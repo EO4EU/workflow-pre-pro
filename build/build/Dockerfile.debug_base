@@ -1,0 +1,14 @@
+FROM registry.apps.eo4eu.eu/eo4eu/eo4eu-provision-handler/utils/base-images/alpine-kafka-python:3.12
+
+WORKDIR /app
+
+COPY pre_pro pre_pro
+COPY build/libs/eo4eu-base-utils /build/eo4eu-base-utils
+COPY build/libs/eo4eu-comm-utils /build/eo4eu-comm-utils
+COPY build/libs/eo4eu-data-utils /build/eo4eu-data-utils
+COPY build/libs/adamapi /build/adamapi
+
+RUN pip install --no-cache-dir -e /build/eo4eu-base-utils && \
+    pip install --no-cache-dir -e /build/eo4eu-comm-utils[kafka] && \
+    pip install --no-cache-dir -e /build/eo4eu-data-utils[s3] &&\
+    pip install --no-cache-dir -e /build/adamapi

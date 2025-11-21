@@ -1,0 +1,24 @@
+export AWS_ACCESS_KEY_ID=$(pass eo4eu/dev-aws-access-key-id)
+export AWS_SECRET_ACCESS_KEY=$(pass eo4eu/dev-aws-secret-access-key)
+export S3_REGION_NAME=us-east-1
+export S3_ENDPOINT_URL=$(pass eo4eu/dev-endpoint-url)
+export GITLAB_USERNAME=apogr
+export GITLAB_TOKEN=$(pass eo4eu/read-reg-pat)
+
+export ADAM_API_KEY=$(pass eo4eu/adam-api-key)
+export ADAM_UC5_DS=$(pass eo4eu/adam-uc5-ds)
+export EUMETSAT_FTP_USER=$(pass eo4eu/eumetsat-ftp-user)
+export EUMETSAT_FTP_PASS=$(pass eo4eu/eumetsat-ftp-pass)
+export EUMETSAT_FTP_USER_DAILY=$(pass eo4eu/eumetsat-ftp-user-daily)
+export EUMETSAT_FTP_PASS_DAILY=$(pass eo4eu/eumetsat-ftp-pass-daily)
+
+export ADAM_KEY=$(pass eo4eu/adam-api-key)
+export ADAM_URL=$(pass eo4eu/adam-api-url)
+export ADS_KEY=$(pass eo4eu/ads-key)
+export ADS_URL=$(pass eo4eu/ads-url)
+export CDS_KEY=$(pass eo4eu/cds-key)
+export CDS_URL=$(pass eo4eu/cds-url)
+export DDS_KEY=$(pass eo4eu/ddsapi-key)
+export DDS_URL=$(pass eo4eu/ddsapi-url)
+export SENTINELHUB_CLIENT_ID=$(pass eo4eu/sentinelhub-client-id)
+export SENTINELHUB_CLIENT_SECRET=$(pass eo4eu/sentinelhub-client-secret)

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "ERA5_LAND_2M_TEMPERATURE_20240109220000.tif",
+    "metadata": {
+      "Geometry": [
+        {
+          "attributeName": "Geometry",
+          "children": {
+            "Geometry": [
+              {
+                "attributeName": "Geometry",
+                "children": {
+                  "Coordinates": [
+                    {
+                      "attributeName": "Coordinates",
+                      "children": null,
+                      "dataType": "String",
+                      "values": [
+                        "[[-179.950003, -90], [0.02499849999999526, -90], [0.02499849999999526, 90], [-179.950003, 90], [-179.950003, -90]]"
+                      ]
+                    }
+                  ],
+                  "Type": [
+                    {
+                      "attributeName": "Type",
+                      "children": null,
+                      "dataType": "String",
+                      "values": [
+                        "Polygon"
+                      ]
+                    }
+                  ]
+                },
+                "dataType": "Composite",
+                "values": null
+              },
+              {
+                "attributeName": "Geometry",
+                "children": {
+                  "Coordinates": [
+                    {
+                      "attributeName": "Coordinates",
+                      "children": null,
+                      "dataType": "String",
+                      "values": [
+                        "[[0.02499849999999526, -90], [180, -90], [180, 90], [0.02499849999999526, 90], [0.02499849999999526, -90]]"
+                      ]
+                    }
+                  ],
+                  "Type": [
+                    {
+                      "attributeName": "Type",
+                      "children": null,
+                      "dataType": "String",
+                      "values": [
+                        "Polygon"
+                      ]
+                    }
+                  ]
+                },
+                "dataType": "Composite",
+                "values": null
+              }
+            ],
+            "Type": [
+              {
+                "attributeName": "Type",
+                "children": null,
+                "dataType": "String",
+                "values": [
+                  "GeometryCollection"
+                ]
+              }
+            ]
+          },
+          "dataType": "Composite",
+          "values": null
+        }
+      ],
+      "Date": [
+        {
+          "attributeName": "Date",
+          "children": null,
+          "dataType": "Date",
+          "values": [
+            "01/09/2024 22:00:00"
+          ]
+        }
+      ]
+    },
+    "features": null,
+    "baseHash": "4cXZI+gtsU4I77OcWcQIfJiCFAkTaVMR41YOhMThSCo=",
+    "completeHash": "ZyRvavUkxRvWK1rpdn3ibHo1UcKFtvoDpV4N1PW4ibQ="
+  }
+]
